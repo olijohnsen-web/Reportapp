@@ -1,0 +1,20 @@
+# Runtime config (contains database credentials)
+config.json
+
+# Uploaded logo files
+logo.jpg
+logo.jpeg
+logo.png
+logo.gif
+logo.svg
+logo.webp
+
+# Uploaded files directory
+uploads/
+
+# PHP error logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
